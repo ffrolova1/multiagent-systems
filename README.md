@@ -36,7 +36,6 @@ jade-multiagent-systems-github/
 │   ├── task1/                   # задачи 1а–1и
 │   ├── task2/                   # задачи 2а–2в
 │   └── app/                     # процессы главного и периферийного контейнеров
-├── .gitignore
 └── README.md
 
 
